@@ -1,0 +1,8 @@
+streamlit
+sympy
+plotly
+numpy
+transformers
+torch
+requests
+python-dotenv
